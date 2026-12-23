@@ -42,7 +42,7 @@
 <a href="#featured-projects">Projects</a> &nbsp; / &nbsp;
 <a href="#research">Research</a> &nbsp; / &nbsp;
 <a href="#technology-stack">Stack</a> &nbsp; / &nbsp;
-<a href="#experience">Experience</a>
+<a href="#experience">Experience</a> &nbsp; / &nbsp; <a href="#repository-directory">Repository Directory</a>
 
 </div>
 
